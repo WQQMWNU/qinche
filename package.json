@@ -1,0 +1,25 @@
+{
+  "name": "awesomejulie-dsh-plugin-qinche-n109-boot",
+  "version": "1.0.1",
+  "description": "AwesomeJulie · 秦彻 N109区 开机动画（DeepSeek Harness Web UI）",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./client": "./dist/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "cordis.patch.yml", "boot.html", "src", "scripts"],
+  "scripts": {
+    "build": "node scripts/gen-boot-html.mjs && node scripts/wrap-client.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": ["@deepseek-ai/dsh-client-ui-renderer", "@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-ui-settings"],
+      "platform": "web"
+    }
+  },
+  "keywords": ["dsh", "deepseek-harness", "plugin", "boot-animation", "awesomejulie"],
+  "license": "MIT"
+}
