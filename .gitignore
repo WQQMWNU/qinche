@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+*.zip
+
+# dist/ 是运行时必需目录（dist/index.js、dist/client.js），不要忽略

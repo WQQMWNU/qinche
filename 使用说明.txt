@@ -1,0 +1,36 @@
+AwesomeJulie · 秦彻 N109区 开机动画（DeepSeek Harness 插件）
+==========================================================
+
+一、安装
+1. 下载本仓库（git clone，或网页 Download ZIP 后解压）到任意位置
+2. 终端进入这个文件夹（里面有 package.json 的那一层），执行：
+   dsh plugin --profile web add .
+3. 重启 dsh web，浏览器里强制刷新（Mac：Cmd+Shift+R，Windows：Ctrl+Shift+R）
+
+二、使用
+- 打开 Harness 网页时自动播放开机动画（整页全屏，无需点击）
+- 同一个标签页只播一次；刷新不会重播，新开标签页会再播
+- 点画面、点右下角 SKIP 或按 Esc 可跳过；播完自动淡出
+
+三、背景音乐（可选）
+设置 → 通用 → 「秦彻 · N109 开机动画」这一行：
+- 选择音乐：选本地音频文件
+- 粘贴链接：直接音频链接，或网易云歌曲页链接（会自动转换）
+- 清除：去掉背景音乐
+- 预览开机动画：立即重播一次
+音乐保存在浏览器本地（IndexedDB），卸载插件后也会保留；不想要了点「清除」。
+
+四、控制台命令（设置页那一行没出现时用）
+  qincheN109Replay()            重播
+  qincheN109SetMusic()          选择本地音乐
+  qincheN109SetMusicUrl('链接')  使用音乐链接
+  qincheN109ClearMusic()        清除音乐
+
+五、排查
+打开浏览器控制台，找这一行：
+  [qinche-n109-boot] loaded · settings slot: yes · react: yes · locale: yes
+有 NO 的话，把这行截图发出来。
+
+六、重新构建（改了 boot.html 或 src 之后）
+  npm i -D esbuild
+  npm run build

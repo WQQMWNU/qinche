@@ -20,6 +20,15 @@
       "platform": "web"
     }
   },
-  "keywords": ["dsh", "deepseek-harness", "plugin", "boot-animation", "awesomejulie"],
+  "keywords": ["dsh", "deepseek-harness", "plugin", "boot-animation", "awesomejulie", "qinche", "lads"],
+  "author": "WQQMWNU",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WQQMWNU/qinche.git"
+  },
+  "homepage": "https://github.com/WQQMWNU/qinche#readme",
+  "bugs": {
+    "url": "https://github.com/WQQMWNU/qinche/issues"
+  },
   "license": "MIT"
 }
